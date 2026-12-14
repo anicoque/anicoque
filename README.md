@@ -31,7 +31,13 @@ Proyecto colaborativo enfocado en el análisis y segmentación de clientes media
 **Mi contribución:** limpieza y preparación de datos, construcción de variables RFM, elaboración de la demo y presentación de resultados.
 
 ### 🌱 [PoliFocus](https://github.com/FaridLoaiza/POO-P3-G09)
-Aplicación académica colaborativa desarrollada en Java para la gestión de actividades, seguimiento de hidratación, registro de acciones sostenibles y un juego de memoria ecológico.
+
+Proyecto académico colaborativo desarrollado en Java para la asignatura de Programación Orientada a Objetos. Consiste en una aplicación que integra módulos de gestión de actividades, control de hidratación, sostenibilidad y un juego de memoria ecológico.
+
+**Mi contribución:**
+- Desarrollo del 40 % del paquete `espol.poo.modelo`.
+- Implementación de clases principales del modelo, incluyendo clases abstractas, enumeraciones (Enums) y relaciones de herencia entre actividades.
+- Elaboración del diagrama UML del proyecto.
 
 ## 📚 Formación y certificaciones
 
